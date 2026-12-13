@@ -4,6 +4,16 @@ If you are upgrading the Uplift Desk integration, here is what improves for
 you. No configuration changes are required — existing setups keep working as
 they are.
 
+- **New: the desk as a cover.** Your desk now also appears as a **cover**
+  entity, named after the desk itself. **Open** moves the desk to its top
+  height limit, **close** to its bottom limit, **Stop** cancels a move, and
+  you can set the desk to a **position** (0-100%) across its height range.
+  The cover shows *opening*/*closing* while a commanded move is in progress;
+  moves made from the desk's keypad update the position but not the
+  opening/closing state. The Height Setpoint number and preset buttons are
+  unchanged — the cover is an additional way to control the desk. See
+  [Controlling the Desk with the Cover](desk-cover.md).
+
 - **Height Setpoint is now a true target display.** The **Height Setpoint**
   number shows the height you commanded while the desk is moving toward it,
   and returns to *unknown* when the desk arrives, the move is interrupted

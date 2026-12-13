@@ -64,22 +64,23 @@ This integration relies on the uplift-ble Python package, which can be found on 
 
 > Presets can be programmed from Home Assistant with the **Save Height as Preset** buttons (see [Saving Presets](#saving-presets)).
 
-The integration currently provides up to 15 entities:
+The integration currently provides up to 16 entities:
 1. A sensor for the current height of the desk. This will update automatically as your desk is moving, though it is not instantaneous and should not be relied on for safety.
 2. A button to move the desk to its configured preset 1.
 3. A button to move the desk to its configured preset 2.
 4. A disabled-by-default button to move supported desks to configured preset 3.
 5. A disabled-by-default button to move supported desks to configured preset 4.
 6. A number to move the desk to a specific height (the Height Setpoint).
-7. A Stop button to stop movement and cancel pending preset or height requests.
-8. A configuration button to save the desk's current height as preset 1.
-9. A configuration button to save the desk's current height as preset 2.
-10. A disabled-by-default configuration button to save a supported desk's current height as preset 3.
-11. A disabled-by-default configuration button to save a supported desk's current height as preset 4.
-12. A diagnostic sensor for the height stored in preset 1.
-13. A diagnostic sensor for the height stored in preset 2.
-14. A disabled-by-default diagnostic sensor for the height stored in preset 3 on supported desks.
-15. A disabled-by-default diagnostic sensor for the height stored in preset 4 on supported desks.
+7. A cover that controls the desk as a cover: open moves the desk to its top height limit, close to its bottom limit, and a position (0-100%) across the desk's height range can be set.
+8. A Stop button to stop movement and cancel pending preset or height requests.
+9. A configuration button to save the desk's current height as preset 1.
+10. A configuration button to save the desk's current height as preset 2.
+11. A disabled-by-default configuration button to save a supported desk's current height as preset 3.
+12. A disabled-by-default configuration button to save a supported desk's current height as preset 4.
+13. A diagnostic sensor for the height stored in preset 1.
+14. A diagnostic sensor for the height stored in preset 2.
+15. A disabled-by-default diagnostic sensor for the height stored in preset 3 on supported desks.
+16. A disabled-by-default diagnostic sensor for the height stored in preset 4 on supported desks.
 
 Preset 3 and 4 buttons and sensors are currently limited to the verified `0x00FF`,
 `0xFE60`, and `0xFF00` connected GATT profiles. Some V3 adapters advertise

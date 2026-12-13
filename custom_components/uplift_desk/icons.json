@@ -50,6 +50,11 @@
             "desk_height_setpoint":{
                 "default": "mdi:arrow-up-down"
             }
+        },
+        "cover":{
+            "desk_cover":{
+                "default": "mdi:desk"
+            }
         }
     }
 }
