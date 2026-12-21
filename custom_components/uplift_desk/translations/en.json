@@ -136,6 +136,11 @@
             "desk_height_setpoint": {
                 "name": "Height Setpoint"
             }
+        },
+        "cover": {
+            "desk_cover": {
+                "name": "Desk Cover"
+            }
         }
     }
 }
